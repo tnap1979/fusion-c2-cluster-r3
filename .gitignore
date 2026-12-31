@@ -1,0 +1,9 @@
+*.VBF
+*.vbf
+*.bin
+*.elf
+*.o
+__pycache__/
+*.csv
+*.abt
+*.ab

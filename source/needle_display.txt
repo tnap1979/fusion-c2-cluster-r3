@@ -1,0 +1,54 @@
+000d0040 <.text+0xc0040>:
+   d0040:	se_mflr r0
+   d0042:	se_stw  r0,4(r1)
+   d0044:	e_stwu  r1,-32(r1)
+   d0048:	se_stw  r31,28(r1)
+   d004a:	e_bl    0x4d482
+   d004e:	e_clrlwi r31,r3,16
+   d0052:	e_cmpl16i r31,6000
+   d0056:	se_bge  0xd00ba
+   d0058:	e_bl    0x4f762
+   d005c:	e_clrlwi r0,r3,24
+   d0060:	se_cmpi r0,0
+   d0062:	se_bne  0xd00ba
+   d0064:	e_li    r3,255
+   d0068:	se_li   r4,1
+   d006a:	e_bl    0x3baa2
+   d006e:	e_clrlwi r0,r3,24
+   d0072:	se_cmpi r0,0
+   d0074:	se_beq  0xd00ba
+   d0076:	e_lis   r5,16385
+   d007a:	e_add16i r5,r5,-22576
+   d007e:	se_lhz  r3,0(r5)
+   d0080:	se_cmpi r3,0
+   d0082:	se_beq  0xd00ba
+   d0084:	se_lwz  r4,4(r5)
+   d0086:	e_lis   r6,65524
+   d008a:	e_lwz   r0,-16380(r6)
+   d008e:	se_sub  r0,r4
+   d0090:	e_lis   r6,31
+   d0094:	e_add16i r6,r6,-31616
+   d0098:	se_cmpl r0,r6
+   d009a:	se_bge  0xd00ba
+   d009c:	e_add16i r3,r3,-3081
+   d00a0:	se_cmpi r3,0
+   d00a2:	se_bge  0xd00a6
+   d00a4:	se_li   r3,0
+   d00a6:	e_mull2i r3,7425
+   d00aa:	e_srwi  r3,r3,10
+   d00ae:	e_li    r4,10000
+   d00b2:	se_cmpl r3,r4
+   d00b4:	se_ble  0xd00bc
+   d00b6:	se_mr   r3,r4
+   d00b8:	se_b    0xd00bc
+   d00ba:	se_mr   r3,r31
+   d00bc:	se_lwz  r31,28(r1)
+   d00be:	se_addi r1,32
+   d00c0:	se_lwz  r0,4(r1)
+   d00c2:	se_mtlr r0
+   d00c4:	se_blr
+   d00c6:	se_nop
+   d00c8:	se_subi. r0,18
+   d00ca:	se_isync
+   d00cc:
+
